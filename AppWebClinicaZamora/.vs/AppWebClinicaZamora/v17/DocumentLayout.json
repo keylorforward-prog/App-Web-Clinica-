@@ -1,0 +1,381 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|c:\\users\\keylo\\desktop\\kdbm14\\archive kdbm\\programacion 4\\.seccion 8 endpoints\\appwebclinicazamora\\appwebclinicazamora\\views\\usuarios\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|solutionrelative:appwebclinicazamora\\views\\usuarios\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|c:\\users\\keylo\\desktop\\kdbm14\\archive kdbm\\programacion 4\\.seccion 8 endpoints\\appwebclinicazamora\\appwebclinicazamora\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|solutionrelative:appwebclinicazamora\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|c:\\users\\keylo\\desktop\\kdbm14\\archive kdbm\\programacion 4\\.seccion 8 endpoints\\appwebclinicazamora\\appwebclinicazamora\\controllers\\procedimientoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|solutionrelative:appwebclinicazamora\\controllers\\procedimientoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|c:\\users\\keylo\\desktop\\kdbm14\\archive kdbm\\programacion 4\\.seccion 8 endpoints\\appwebclinicazamora\\appwebclinicazamora\\views\\procedimientos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|solutionrelative:appwebclinicazamora\\views\\procedimientos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|c:\\users\\keylo\\desktop\\kdbm14\\archive kdbm\\programacion 4\\.seccion 8 endpoints\\appwebclinicazamora\\appwebclinicazamora\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|solutionrelative:appwebclinicazamora\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|c:\\users\\keylo\\desktop\\kdbm14\\archive kdbm\\programacion 4\\.seccion 8 endpoints\\appwebclinicazamora\\appwebclinicazamora\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|solutionrelative:appwebclinicazamora\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|c:\\users\\keylo\\desktop\\kdbm14\\archive kdbm\\programacion 4\\.seccion 8 endpoints\\appwebclinicazamora\\appwebclinicazamora\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|solutionrelative:appwebclinicazamora\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|c:\\users\\keylo\\desktop\\kdbm14\\archive kdbm\\programacion 4\\.seccion 8 endpoints\\appwebclinicazamora\\appwebclinicazamora\\views\\usuarios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|solutionrelative:appwebclinicazamora\\views\\usuarios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|c:\\users\\keylo\\desktop\\kdbm14\\archive kdbm\\programacion 4\\.seccion 8 endpoints\\appwebclinicazamora\\appwebclinicazamora\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|solutionrelative:appwebclinicazamora\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|c:\\users\\keylo\\desktop\\kdbm14\\archive kdbm\\programacion 4\\.seccion 8 endpoints\\appwebclinicazamora\\appwebclinicazamora\\views\\procedimientos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|solutionrelative:appwebclinicazamora\\views\\procedimientos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|c:\\users\\keylo\\desktop\\kdbm14\\archive kdbm\\programacion 4\\.seccion 8 endpoints\\appwebclinicazamora\\appwebclinicazamora\\models\\apiservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|solutionrelative:appwebclinicazamora\\models\\apiservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|c:\\users\\keylo\\desktop\\kdbm14\\archive kdbm\\programacion 4\\.seccion 8 endpoints\\appwebclinicazamora\\appwebclinicazamora\\models\\procedimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|solutionrelative:appwebclinicazamora\\models\\procedimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|c:\\users\\keylo\\desktop\\kdbm14\\archive kdbm\\programacion 4\\.seccion 8 endpoints\\appwebclinicazamora\\appwebclinicazamora\\views\\citas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|solutionrelative:appwebclinicazamora\\views\\citas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|c:\\users\\keylo\\desktop\\kdbm14\\archive kdbm\\programacion 4\\.seccion 8 endpoints\\appwebclinicazamora\\appwebclinicazamora\\views\\citas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|solutionrelative:appwebclinicazamora\\views\\citas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|c:\\users\\keylo\\desktop\\kdbm14\\archive kdbm\\programacion 4\\.seccion 8 endpoints\\appwebclinicazamora\\appwebclinicazamora\\models\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735384BF-CF63-42C0-BC3D-38FFA64E7E03}|AppWebClinicaZamora\\AppWebClinicaZamora.csproj|solutionrelative:appwebclinicazamora\\models\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 24,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f53-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{f2bd8fb8-fc94-3dae-a733-fd993c73cc87}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{f2bd8fb8-fc94-3dae-a733-fd993c73cc87}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Views\\Usuarios\\Create.cshtml",
+              "RelativeDocumentMoniker": "AppWebClinicaZamora\\Views\\Usuarios\\Create.cshtml",
+              "ToolTip": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Views\\Usuarios\\Create.cshtml*",
+              "RelativeToolTip": "AppWebClinicaZamora\\Views\\Usuarios\\Create.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T22:12:55.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "AppWebClinicaZamora\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "AppWebClinicaZamora\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAEwCwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:52:40.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProcedimientosController.cs",
+              "DocumentMoniker": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Controllers\\ProcedimientosController.cs",
+              "RelativeDocumentMoniker": "AppWebClinicaZamora\\Controllers\\ProcedimientosController.cs",
+              "ToolTip": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Controllers\\ProcedimientosController.cs",
+              "RelativeToolTip": "AppWebClinicaZamora\\Controllers\\ProcedimientosController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:27:55.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Views\\Procedimientos\\Create.cshtml",
+              "RelativeDocumentMoniker": "AppWebClinicaZamora\\Views\\Procedimientos\\Create.cshtml",
+              "ToolTip": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Views\\Procedimientos\\Create.cshtml",
+              "RelativeToolTip": "AppWebClinicaZamora\\Views\\Procedimientos\\Create.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAA8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T22:08:39.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CitasController.cs",
+              "DocumentMoniker": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Controllers\\CitasController.cs",
+              "RelativeDocumentMoniker": "AppWebClinicaZamora\\Controllers\\CitasController.cs",
+              "ToolTip": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Controllers\\CitasController.cs",
+              "RelativeToolTip": "AppWebClinicaZamora\\Controllers\\CitasController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T19:17:15.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "AppWebClinicaZamora\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "AppWebClinicaZamora\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:35:11.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "AppWebClinicaZamora\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "AppWebClinicaZamora\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T20:53:06.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Views\\Usuarios\\Index.cshtml",
+              "RelativeDocumentMoniker": "AppWebClinicaZamora\\Views\\Usuarios\\Index.cshtml",
+              "ToolTip": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Views\\Usuarios\\Index.cshtml",
+              "RelativeToolTip": "AppWebClinicaZamora\\Views\\Usuarios\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T22:00:20.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "AppWebClinicaZamora\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Models\\Usuario.cs",
+              "RelativeToolTip": "AppWebClinicaZamora\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:51:08.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Views\\Procedimientos\\Index.cshtml",
+              "RelativeDocumentMoniker": "AppWebClinicaZamora\\Views\\Procedimientos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Views\\Procedimientos\\Index.cshtml",
+              "RelativeToolTip": "AppWebClinicaZamora\\Views\\Procedimientos\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T21:40:05.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Procedimiento.cs",
+              "DocumentMoniker": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Models\\Procedimiento.cs",
+              "RelativeDocumentMoniker": "AppWebClinicaZamora\\Models\\Procedimiento.cs",
+              "ToolTip": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Models\\Procedimiento.cs",
+              "RelativeToolTip": "AppWebClinicaZamora\\Models\\Procedimiento.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:24:56.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "APIServices.cs",
+              "DocumentMoniker": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Models\\APIServices.cs",
+              "RelativeDocumentMoniker": "AppWebClinicaZamora\\Models\\APIServices.cs",
+              "ToolTip": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Models\\APIServices.cs",
+              "RelativeToolTip": "AppWebClinicaZamora\\Models\\APIServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T19:11:46.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Views\\Citas\\Create.cshtml",
+              "RelativeDocumentMoniker": "AppWebClinicaZamora\\Views\\Citas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Views\\Citas\\Create.cshtml",
+              "RelativeToolTip": "AppWebClinicaZamora\\Views\\Citas\\Create.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T21:08:20.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Views\\Citas\\Index.cshtml",
+              "RelativeDocumentMoniker": "AppWebClinicaZamora\\Views\\Citas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Views\\Citas\\Index.cshtml",
+              "RelativeToolTip": "AppWebClinicaZamora\\Views\\Citas\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T20:51:50.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Cita.cs",
+              "DocumentMoniker": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Models\\Cita.cs",
+              "RelativeDocumentMoniker": "AppWebClinicaZamora\\Models\\Cita.cs",
+              "ToolTip": "C:\\Users\\keylo\\Desktop\\KDBM14\\ARCHIVE KDBM\\PROGRAMACION 4\\.SECCION 8 ENDPOINTS\\AppWebClinicaZamora\\AppWebClinicaZamora\\Models\\Cita.cs",
+              "RelativeToolTip": "AppWebClinicaZamora\\Models\\Cita.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T19:09:21.112Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 16,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

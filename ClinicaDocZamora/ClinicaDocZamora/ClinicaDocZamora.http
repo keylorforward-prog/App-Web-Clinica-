@@ -1,0 +1,6 @@
+@ClinicaDocZamora_HostAddress = http://localhost:5211
+
+GET {{ClinicaDocZamora_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
